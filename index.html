@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mili-lion Official | Links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Dark-top to bright-bottom gradient background */
+    body {
+      background: linear-gradient(180deg, #5c4040 0%, #a07060 40%, #d4a898 100%);
+      background-attachment: fixed;
+      font-family: 'Space Mono', monospace;
+      color: #1a0f0f;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 40px 16px 60px;
+    }
+
+    /* Card */
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: rgba(255, 238, 225, 0.72);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 28px;
+      padding: 36px 28px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 8px 40px rgba(50, 20, 20, 0.22);
+    }
+
+    /* Profile section */
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      width: 100%;
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255,255,255,0.85);
+      box-shadow: 0 3px 14px rgba(80, 30, 30, 0.22);
+    }
+
+    .profile-name {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      color: #1a0f0f;
+    }
+
+    .profile-bio {
+      font-size: 13px;
+      text-align: center;
+      line-height: 1.65;
+      max-width: 300px;
+      color: #3d2020;
+      opacity: 0.80;
+    }
+
+    /* Social icon row */
+    .socials {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .social-icon {
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: rgba(0,0,0,0.09);
+      transition: background 0.15s;
+      color: #1a0f0f;
+      text-decoration: none;
+    }
+
+    .social-icon:hover {
+      background: rgba(0,0,0,0.18);
+    }
+
+    .social-icon svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    /* Links */
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      min-height: 58px;
+      border: 1.5px solid rgba(80, 30, 30, 0.18);
+      border-radius: 29px;
+      background: rgba(255, 255, 255, 0.55);
+      color: #1a0f0f;
+      text-decoration: none;
+      font-family: 'Space Mono', monospace;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+      overflow: hidden;
+      position: relative;
+      padding: 6px 20px 6px 6px;
+      gap: 14px;
+    }
+
+    .link-btn:hover {
+      background: rgba(255, 255, 255, 0.78);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(80, 30, 30, 0.14);
+    }
+
+    .link-btn:active {
+      transform: translateY(0);
+    }
+
+    /* Circular thumbnail on the left */
+    .link-thumb {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 2px solid rgba(255,255,255,0.7);
+      box-shadow: 0 1px 6px rgba(0,0,0,0.12);
+    }
+
+    .link-label {
+      flex: 1;
+      text-align: center;
+      /* offset left to visually center label accounting for the thumb */
+      padding-right: 46px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 28px;
+      font-size: 11px;
+      color: rgba(255,255,255,0.55);
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <!-- Profile -->
+    <div class="profile">
+      <img
+        class="avatar"
+        src="./mili-lion Official_ TikTok, Instagram, Twitch _ Linktree_files/31374618-94d0-481b-a595-ceead5289c96_2ad4fac0f55cef8a7717b8df8e23cc10-tplv-tiktokx-cropcenter-1080-1080.jpeg"
+        alt="mili-lion avatar"
+      />
+      <div class="profile-name">mili-lion</div>
+      <div class="profile-bio">✨ Creating magic with every click! Stay tuned for my adventures! 🎉</div>
+    </div>
+
+    <!-- Social icon row -->
+    <div class="socials">
+      <a class="social-icon" href="https://www.tiktok.com/@milili" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/>
+        </svg>
+      </a>
+      <a class="social-icon" href="https://www.instagram.com/mililith" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+        </svg>
+      </a>
+      <a class="social-icon" href="https://www.twitch.tv/mililionline" target="_blank" rel="noopener noreferrer" aria-label="Twitch">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Link buttons -->
+    <div class="links">
+
+      <!-- TikTok -->
+      <a class="link-btn" href="https://www.tiktok.com/@milili" target="_blank" rel="noopener noreferrer">
+        <img
+          class="link-thumb"
+          src="./mili-lion Official_ TikTok, Instagram, Twitch _ Linktree_files/64f3b99e-31c0-4901-8994-f15384d42523_2ad4fac0f55cef8a7717b8df8e23cc10-tplv-tiktokx-cropcenter-1080-1080.jpeg"
+          alt="TikTok"
+        />
+        <span class="link-label">TikTok</span>
+      </a>
+
+      <!-- Instagram -->
+      <a class="link-btn" href="https://www.instagram.com/mililith" target="_blank" rel="noopener noreferrer">
+        <img
+          class="link-thumb"
+          src="./mili-lion Official_ TikTok, Instagram, Twitch _ Linktree_files/7612fadd-1d29-4eb1-9006-2e97c4032e23_117294085-119512642945182-1273859395577332578-n.jpeg"
+          alt="Instagram"
+        />
+        <span class="link-label">Instagram</span>
+      </a>
+
+      <!-- Twitch -->
+      <a class="link-btn" href="https://www.twitch.tv/mililionline" target="_blank" rel="noopener noreferrer">
+        <img
+          class="link-thumb"
+          src="./mili-lion Official_ TikTok, Instagram, Twitch _ Linktree_files/9a7c4589-d24b-492c-939f-f94a7c7ec4cc_twitch-logo3.jpeg"
+          alt="Twitch"
+        />
+        <span class="link-label">Twitch</span>
+      </a>
+
+    </div>
+
+  </div>
+
+  <footer>mili-lion &copy; 2026</footer>
+
+</body>
+</html>
